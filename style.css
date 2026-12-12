@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f2f7f0;color:#17301c}
+header{display:flex;gap:16px;align-items:center;padding:24px 32px;background:linear-gradient(120deg,#14532d,#16a34a);color:#fff;flex-wrap:wrap}
+.logo{font-size:44px}
+h1{margin:0;font-size:34px;letter-spacing:.5px}
+.tagline{margin:4px 0 0;opacity:.92}
+.badge{margin-left:auto;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
+main{max-width:920px;margin:24px auto;padding:0 16px 32px;display:grid;gap:20px}
+.card{background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 4px 18px rgba(20,83,45,.10)}
+h2{margin:0 0 6px;font-size:21px}
+.hint{color:#4b6350;margin:0 0 14px;font-size:14px;line-height:1.5}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+input,select{flex:1;min-width:180px;padding:12px 14px;border:2px solid #cfe3d2;border-radius:10px;font-size:16px;background:#fbfefb}
+input:focus,select:focus{outline:none;border-color:#16a34a}
+button{background:#16a34a;color:#fff;border:0;padding:12px 22px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer}
+button:hover{background:#15803d}
+.chips{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:#e7f4e9;border:1px solid #bfe0c6;color:#14532d;padding:6px 12px;border-radius:999px;font-size:13px;cursor:pointer}
+.chip:hover{background:#d3ecd8}
+.result{margin-top:16px;border-radius:12px;padding:16px 18px;line-height:1.55}
+.hidden{display:none}
+.bin-recycle{background:#e8f5e9;border-left:8px solid #16a34a}
+.bin-compost{background:#fef9e7;border-left:8px solid #ca8a04}
+.bin-hazard{background:#fdecec;border-left:8px solid #dc2626}
+.bin-residual{background:#eef2f7;border-left:8px solid #64748b}
+.bin-unknown{background:#f5f0fa;border-left:8px solid #7c3aed}
+.result h3{margin:0 0 6px;font-size:19px}
+.result p{margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.grid label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.grid input{width:100%}
+.big{font-size:26px;font-weight:800;color:#14532d}
+#logList{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+#logList li{background:#f2f7f0;border:1px solid #d9eadd;border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px}
+#logList button{background:#fff;color:#b91c1c;border:1px solid #fecaca;padding:4px 10px;font-size:13px}
+footer{text-align:center;color:#5b7261;font-size:13px;padding:0 16px 28px;line-height:1.6}
+@media(max-width:640px){header{padding:20px}.badge{margin-left:0}}

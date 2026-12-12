@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PilahKu — Sort Smarter, Waste Less</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">♻️</div>
+  <div>
+    <h1>PilahKu</h1>
+    <p class="tagline">Sort smarter, waste less — a waste-sorting helper for Indonesian households &amp; schools</p>
+  </div>
+  <div class="badge">Arbiter Hacks V1 · Theme Track: Rethinking Waste</div>
+</header>
+
+<main>
+  <section class="card" id="sorter">
+    <h2>🔍 1. Where does this go?</h2>
+    <p class="hint">Type an item (English or Indonesian) and PilahKu tells you the right bin, how to prepare it, and why it matters.</p>
+    <div class="searchrow">
+      <input id="search" type="text" placeholder="e.g. plastic bottle, botol plastik, banana peel, baterai…" autocomplete="off">
+      <button id="searchBtn">Sort it</button>
+    </div>
+    <div class="chips" id="quickChips"></div>
+    <div id="result" class="result hidden"></div>
+  </section>
+
+  <section class="card" id="impact">
+    <h2>🌍 2. Impact calculator</h2>
+    <p class="hint">Log what you sorted this week. PilahKu estimates CO₂e avoided and the waste-bank (bank sampah) value in rupiah.</p>
+    <div class="grid">
+      <label>Plastic (kg)<input type="number" id="kgPlastic" min="0" step="0.1" value="2"></label>
+      <label>Paper &amp; cardboard (kg)<input type="number" id="kgPaper" min="0" step="0.1" value="3"></label>
+      <label>Metal cans (kg)<input type="number" id="kgMetal" min="0" step="0.1" value="0.5"></label>
+      <label>Glass (kg)<input type="number" id="kgGlass" min="0" step="0.1" value="1"></label>
+      <label>Food / organic (kg)<input type="number" id="kgOrganic" min="0" step="0.1" value="5"></label>
+    </div>
+    <button id="calcBtn">Calculate my impact</button>
+    <div id="impactResult" class="result hidden"></div>
+  </section>
+
+  <section class="card" id="log">
+    <h2>📅 3. My sorting log &amp; bank sampah schedule</h2>
+    <p class="hint">Save each drop-off. Your log stays in this browser (localStorage) — no account, works offline.</p>
+    <div class="searchrow">
+      <input id="logItem" type="text" placeholder="Item dropped off, e.g. 10 plastic bottles">
+      <select id="logDay">
+        <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option><option selected>Saturday</option><option>Sunday</option>
+      </select>
+      <button id="logBtn">Add</button>
+    </div>
+    <ul id="logList"></ul>
+    <p id="logEmpty" class="hint">No drop-offs yet. Tip: most Indonesian bank sampah open on Saturday mornings — bring sorted, clean, dry recyclables.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Built by Abdulloh Abdulloh, a high-school student in Indonesia, for Arbiter Hacks V1.
+  Built with AI assistance (Muse) — see README for disclosure. Emission factors are educational estimates.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
